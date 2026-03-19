@@ -1,0 +1,10 @@
+C:\Users\Alvaro Rivas\Desktop\PRACTICA 3\ACCESO A DATOS\PELICULA\PELICULA\bin\Debug\PELICULA.exe.config
+C:\Users\Alvaro Rivas\Desktop\PRACTICA 3\ACCESO A DATOS\PELICULA\PELICULA\bin\Debug\PELICULA.exe
+C:\Users\Alvaro Rivas\Desktop\PRACTICA 3\ACCESO A DATOS\PELICULA\PELICULA\bin\Debug\PELICULA.pdb
+C:\Users\Alvaro Rivas\Desktop\PRACTICA 3\ACCESO A DATOS\PELICULA\PELICULA\obj\Debug\PELICULA.csproj.AssemblyReference.cache
+C:\Users\Alvaro Rivas\Desktop\PRACTICA 3\ACCESO A DATOS\PELICULA\PELICULA\obj\Debug\PELICULA.Form1.resources
+C:\Users\Alvaro Rivas\Desktop\PRACTICA 3\ACCESO A DATOS\PELICULA\PELICULA\obj\Debug\PELICULA.Properties.Resources.resources
+C:\Users\Alvaro Rivas\Desktop\PRACTICA 3\ACCESO A DATOS\PELICULA\PELICULA\obj\Debug\PELICULA.csproj.GenerateResource.cache
+C:\Users\Alvaro Rivas\Desktop\PRACTICA 3\ACCESO A DATOS\PELICULA\PELICULA\obj\Debug\PELICULA.csproj.CoreCompileInputs.cache
+C:\Users\Alvaro Rivas\Desktop\PRACTICA 3\ACCESO A DATOS\PELICULA\PELICULA\obj\Debug\PELICULA.exe
+C:\Users\Alvaro Rivas\Desktop\PRACTICA 3\ACCESO A DATOS\PELICULA\PELICULA\obj\Debug\PELICULA.pdb
